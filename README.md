@@ -12,3 +12,4 @@ Chapter N is the Nth `## ` section of the story text. Each recording announces i
 
 Change log:
 - 2026-12-04: ammiya now covers every chapter of all 53 stories (ar-EG-ShakirNeural). This batch added 284 missing chapters and re-generated 100 truncated ones (384 files), and re-generated 57 truncated fusha chapters with `ar-SA-HamedNeural`. Each file was checked against the expected duration from its text length.
+- 2026-12-04 (later): the story player now always plays the fusha narration (`ar-SA-HamedNeural`) in both ammiya and fusha modes; the ammiya files are kept but unused. 742 fusha chapters were re-generated from the current text after a duration audit (letters spoken per second) found them shorter than their text. Each segment and each chapter was checked against the expected duration, not file size.
