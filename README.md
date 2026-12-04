@@ -2,7 +2,7 @@
 Audio narration files for Kawakeb Al-Huda stories, one MP3 per chapter, served free via Cloudflare Pages.
 
 Layout:
-- Egyptian-dialect (ammiya) narration, TTS-generated with Microsoft Edge text-to-speech (not human-recorded): `<slug>/ch-N.mp3`
+- Egyptian-dialect (ammiya) narration, TTS-generated with Microsoft Edge text-to-speech (not human-recorded), voice `ar-EG-ShakirNeural`: `<slug>/ch-N.mp3`
 - Modern Standard Arabic (fusha) narration, TTS-generated (Microsoft Edge `ar-SA-HamedNeural` voice): `<slug>/fusha/ch-N.mp3`
 - `audio-manifest.json`: per-story hosted-chapter counts used by the site player to pick the hosted recording before falling back to device text-to-speech.
 
@@ -10,3 +10,5 @@ Chapter N is the Nth `## ` section of the story text. Each recording announces i
 
 `_headers` sets CORS (`Access-Control-Allow-Origin: *`) so the main site (kawakeb-al-huda.pages.dev) can stream the files.
 
+Change log:
+- 2026-12-04: ammiya now covers every chapter of all 53 stories (ar-EG-ShakirNeural). This batch added 284 missing chapters and re-generated 100 truncated ones (384 files), and re-generated 57 truncated fusha chapters with `ar-SA-HamedNeural`. Each file was checked against the expected duration from its text length.
